@@ -1,0 +1,5 @@
+{
+  "name": "Backbone Infrastructure",
+  "description": "Enterprise-grade dashboard for AI Memory and Evaluation. Manage real-time fact ingestion, user context visualizers, and hallucination risk assessment.",
+  "requestFramePermissions": []
+}
